@@ -1,0 +1,26 @@
+---
+name: Notes App                  # display name (shown as the list title)
+slug: notes-app                  # repo folder name
+status: beta                     # live | beta | wip  → colored pill
+stack: [react, node, postgres]   # tech chips
+started: 2026-01-05              # sort key (lists are ordered by this)
+repo: https://github.com/your-username/notes-app
+live: https://notes.example.com  # leave empty ("") if there's no live URL yet
+---
+
+# Notes App
+
+A one-line tagline paragraph — shown in muted text under the title.
+
+## What's left before release
+
+This first paragraph becomes the "📍 where you are" card — a short summary of
+the current state.
+
+- **Task title** — the detail after the dash becomes an "▶ up next" card.
+- **Blocked thing** — any bullet containing the word "blocked" turns into a
+  red "⛔ blocked" card instead.
+
+## What I learned
+
+Optional free text — shown collapsed at the bottom of the list.
